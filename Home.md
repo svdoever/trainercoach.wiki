@@ -6,4 +6,4 @@ You can convert your training programs into an in-app step-by-step guide and tim
 
 Available training collections on this site:
 
-(Index Hot Yoga)[indexhotyoga]
+[Index Hot Yoga](indexhotyoga)
