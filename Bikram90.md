@@ -28,14 +28,14 @@
 - text 4
 - text 5
 
-## Deep breeding
+## Pranayama breathing
 
 - Feet together
 - Interlace fingers
-- Firm grip
 - Knockels under chin
+- Bodyweight heels
+- Tailbone / stomach
 - Look forward in mirror
-- Swallow, start
 - Inhale by the nose
 - Exhale by the mouth
 - Inhale, elbows up
@@ -54,7 +54,6 @@
 - [breath out](3:beep)
 - [breath in](3:beep)
 - [breath out](3:beep)
-
 
 ---
 
